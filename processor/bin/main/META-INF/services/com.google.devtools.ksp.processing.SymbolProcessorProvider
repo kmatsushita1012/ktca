@@ -1,5 +1,5 @@
 com.studiomk.ktca.processor.destination.DestinationProcessorProvider
 com.studiomk.ktca.processor.scope.ScopeProcessorProvider
-
+com.studiomk.ktca.processor.keypath.KeyPathProcessorProvider
 
 

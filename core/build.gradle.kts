@@ -21,6 +21,7 @@ kotlin {
 
 dependencies {
     implementation(libs.kotlinx.coroutines.core)
+    implementation(libs.gson)
 }
 group = "com.github.kmatsushita1012"
 version = "1.0"
